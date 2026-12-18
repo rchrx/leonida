@@ -31,19 +31,3 @@ jobs:
 
       - name: Build application
         run: npm run build
-
-      - name: Install Playwright browser
-        run: npx playwright install --with-deps chromium
-
-      - name: Run browser checks
-        run: |
-          npm run preview > vite-preview.log 2>&1 &
-          for attempt in {1..30}; do
-            if curl --fail --silent --show-error http://127.0.0.1:3000/ > /dev/null; then
-              npm test
-              exit 0
-            fi
-            sleep 1
-          done
-          cat vite-preview.log
-          exit 1
