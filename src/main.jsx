@@ -416,7 +416,7 @@ function MapInfo({ close }) {
           </a>
           ). Locations regrouped and map simplified and restyled.
         </p>
-        <a href="/credits.txt" target="_blank">
+        <a href={`${import.meta.env.BASE_URL}credits.txt`} target="_blank">
           View full credits and licenses
         </a>
       </div>

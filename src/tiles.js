@@ -3,7 +3,7 @@ function load(key, refresh) {
   let tile = atlas.get(key);
   if (!tile) {
     tile = new Image();
-    tile.src = "/atlas/" + key + ".webp";
+    tile.src = import.meta.env.BASE_URL + "atlas/" + key + ".webp";
     atlas.set(key, tile);
     if (atlas.size > 38) atlas.delete(atlas.keys().next().value);
   }
