@@ -1,0 +1,139 @@
+.sidebar nav {
+  gap: 3px;
+  padding: 0 10px;
+}
+.sidebar nav > button {
+  gap: 5px;
+  font-size: 12.5px;
+}
+.sidebar nav > button span {
+  padding: 2px 4px;
+}
+dialog.cheats {
+  width: min(560px, 96vw);
+  max-height: 94dvh;
+  user-select: text;
+}
+.cheats > section {
+  height: min(790px, 92dvh);
+  display: flex;
+  flex-direction: column;
+}
+.cheats header {
+  padding: 20px 22px 12px;
+  border-bottom: 1px solid var(--line);
+  overflow: auto;
+  max-height: 55%;
+}
+.cheats header button {
+  height: 30px;
+  width: 30px;
+  border-radius: 8px;
+  background: #ffffff0d;
+}
+.cheats summary {
+  cursor: pointer;
+  color: var(--pink);
+  font-size: 13px;
+  margin: 10px 0 16px;
+}
+.cheats label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 650;
+}
+.cheats header label,
+.cheats select {
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #212132;
+  padding: 10px;
+  color: #ddddef;
+}
+.cheats input[type="search"] {
+  flex: 1;
+  outline: none;
+}
+.cheats header label:focus-within {
+  border-color: var(--pink);
+}
+.cheats select {
+  width: 49%;
+  margin: 8px 0 10px;
+  font: inherit;
+  font-size: 13px;
+}
+.cheats select + select {
+  margin-left: 2%;
+}
+.cheats small {
+  color: #aaaac4;
+  font-size: 12px;
+  font-weight: 500;
+}
+.cheat-list {
+  padding: 0 22px;
+}
+.cheat-list article {
+  padding: 17px 0;
+  border-bottom: 1px solid var(--line);
+}
+.cheat-list label {
+  cursor: pointer;
+  font-size: 15px;
+}
+.cheat-list small {
+  margin-left: auto;
+  text-align: right;
+}
+.cheats input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: var(--pink);
+  margin: 0;
+}
+.sequence {
+  display: flex;
+  gap: 4px;
+  margin: 12px 0 8px;
+}
+.sequence svg {
+  width: min(34px, 7.6vw);
+  height: auto;
+  padding: 4px;
+  background: #26283e;
+  border: 1px solid #424663;
+  color: #7aebfc;
+  border-radius: 6px;
+}
+.cheat-list p {
+  font-size: 13px;
+  margin: 0;
+}
+.cheat-list b {
+  color: var(--pink);
+  margin-right: 5px;
+}
+.sidebar .cheats footer {
+  display: block;
+  padding: 12px 20px;
+  height: auto;
+  font-size: 12px;
+}
+@media (max-width: 480px) {
+  .cheats header,
+  .cheat-list {
+    padding-inline: 14px;
+  }
+  .cheats input[type="search"] {
+    font-size: 16px;
+  }
+  .cheat-list label {
+    font-size: 14px;
+  }
+  .sequence {
+    gap: 3px;
+  }
+}

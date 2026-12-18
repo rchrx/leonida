@@ -1,0 +1,71 @@
+Interactive map of Leonida — data and acknowledgments
+
+An unofficial GTA VI fan project. Grand Theft Auto and related marks belong to their respective owners. Not affiliated with Rockstar Games or Take-Two.
+
+Location names, coordinates and districts: GTAVIMap by jeanropke
+https://jeanropke.github.io/GTAVIMap/
+The public dataset was filtered, regrouped, rounded and deduplicated. District proximity is approximate. Location coverage and availability may vary by game progress.
+
+GTA VI Map Tiles (CC BY 4.0) — https://map.gtadb.org
+Copyright (C) 2025-2026 GTADB.ORG and contributors
+https://creativecommons.org/licenses/by/4.0/
+The coastline was traced by Leonida Atlas. Road data from GTAVIMap.
+Vector geography: https://github.com/phall1/leonida-atlas (d054fc91de73)
+Simplified, converted vector data and district positions via https://github.com/BragaTy/mapa-leonida-gta6
+Street tiles from gtadb.org and all contributors (d9a123218243).
+For this map the tiles were recolored, resampled, regrouped and converted to WebP.
+Cartography, themes and marker styling redrawn for this project.
+
+MIT License
+
+Copyright (c) 2026 phall1 and Leonida Atlas contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+MIT License
+
+Copyright (c) 2026 Matheus Braga
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+PS5 cheat sequences and unlock requirements
+https://www.gta6cheats.com/
+https://www.gtaboom.com/gta-6-cheats/
+
+Music
+Official station previews streamed from https://www.rockstargames.com/VI/music
+Track names, station associations and community YouTube matches adapted from
+https://github.com/MTheUnexpected-1/GTA6-Radio (public/streaming-catalogue.json)
+All recordings remain with their respective rights holders.

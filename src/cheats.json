@@ -1,0 +1,374 @@
+[
+  [
+    "’65 Vapid Dominator",
+    "Vehicle spawn",
+    "←↑→↓←→←→",
+    "Clear every fitness challenge."
+  ],
+  [
+    "$250,000",
+    "Player",
+    "↑→↓←↑←↓→",
+    "Earn $250,000 by selling goods to a fence."
+  ],
+  [
+    "Airboat 09",
+    "Vehicle spawn",
+    "←↑→↓←↓↑→",
+    "Clear five survival challenges."
+  ],
+  [
+    "All Explosive Weapons",
+    "Combat",
+    "→↑←↑→↑←↑←",
+    "Throw 100 grenades."
+  ],
+  [
+    "Attack Force",
+    "Combat",
+    "↓↑←←→↓↓↑↓",
+    "Use melee attacks to take down 100 enemies, by kill or knockout."
+  ],
+  [
+    "Body Armor",
+    "Player",
+    "↓↑←↑↑↑↑↑↓↓",
+    "Do 100 workouts."
+  ],
+  [
+    "Bravado Banshee",
+    "Vehicle spawn",
+    "←↑→↓←→↑←",
+    "Clear every combat challenge."
+  ],
+  [
+    "Brimstone Golfer",
+    "Vehicle spawn",
+    "←↑→↓←→↑↓",
+    "Clear every sports challenge."
+  ],
+  [
+    "Bubblegum",
+    "Screen filter",
+    "↓↓↑→→↑←←↓↓",
+    "Collect the complete 24-card Vice City Flamingos set."
+  ],
+  [
+    "Cataclysm",
+    "Screen filter",
+    "↓↓↑→→↑←←→→",
+    "Discover Martha’s Vamos in the Progression menu."
+  ],
+  [
+    "Cycle Weather",
+    "Weather and time",
+    "↓→↑↓→↑→",
+    "Finish the main story and reveal the entire map."
+  ],
+  [
+    "Dark Mirror",
+    "Screen filter",
+    "↓↓↑→→↑←←→←",
+    "Earn $500,000 from vehicle sales."
+  ],
+  [
+    "Dollhouse",
+    "Screen filter",
+    "↓↓↑→→↑←←↓→",
+    "Spend eight hours with your partner."
+  ],
+  [
+    "Drunk",
+    "Player",
+    "↑←→↑↑←→↑←→",
+    "Spend $2,500 on alcohol."
+  ],
+  [
+    "Exploding Balls",
+    "Combat",
+    "↓↑←←→↓↓↑→",
+    "Damage 20 enemies with explosions."
+  ],
+  [
+    "Exploding Bottles",
+    "Combat",
+    "↓↑←←→↓↓↑←",
+    "Throw 100 Molotovs."
+  ],
+  [
+    "Explosive Shotgun",
+    "Combat",
+    "↓↑→↓←↓↑→↓←",
+    "Damage 100 enemies with explosions."
+  ],
+  [
+    "Faded Glory",
+    "Screen filter",
+    "↓↓↑→→↑←←←→",
+    "Rob 50 shops with your partner."
+  ],
+  [
+    "Fast Forward",
+    "Screen filter",
+    "↓↓↑→→↑←←↓←",
+    "Meditate 50 times."
+  ],
+  [
+    "Fisheye",
+    "Screen filter",
+    "↓↓↑→→↑←←←↑",
+    "Reel in 100 fish."
+  ],
+  [
+    "Golden Hour",
+    "Screen filter",
+    "↓↓↑→→↑←←↑↑",
+    "Hold hands with your partner for four hours."
+  ],
+  [
+    "Hauners H-AT",
+    "Combat",
+    "→↑←↑→↑←↑↑",
+    "Destroy 100 vehicles with explosions."
+  ],
+  [
+    "Hauners P-996 Lazer",
+    "Vehicle spawn",
+    "←↑→↓←↑↑↓",
+    "Clear every challenge."
+  ],
+  [
+    "Hauners Rhino Tank",
+    "Vehicle spawn",
+    "←↑→↓←→←↑",
+    "Clear every survival challenge."
+  ],
+  [
+    "Hellscape",
+    "Screen filter",
+    "↓↓↑→→↑←←←←",
+    "Steal 100 police vehicles."
+  ],
+  [
+    "HVY Bulldozer",
+    "Vehicle spawn",
+    "←↑→↓←→→↓",
+    "Discover the Bulldozer in the Progression menu."
+  ],
+  [
+    "Incendiary Ammo",
+    "Combat",
+    "↓↑→↓←↓↑→↓↓",
+    "Deal fire damage to 100 enemies."
+  ],
+  [
+    "Infinite Ammo",
+    "Combat",
+    "↓↑→↓←←↑↓↓↓",
+    "Earn at least silver 25 times at shooting ranges."
+  ],
+  [
+    "Inflatable Flamingo",
+    "Vehicle spawn",
+    "←↑→↓←↓↑↓",
+    "Destroy 50 cocaine flamingos."
+  ],
+  [
+    "Interstate Ambulance",
+    "Vehicle spawn",
+    "←↑→↓←→→→",
+    "Discover the Interstate Ambulance in the Progression menu."
+  ],
+  [
+    "Lapwing Mallard",
+    "Vehicle spawn",
+    "←↑→↓←↑↑↑",
+    "Clear five vehicle challenges."
+  ],
+  [
+    "Maibatsu Boomazoom",
+    "Vehicle spawn",
+    "←↑→↓←←↑←",
+    "Clear five shopping challenges."
+  ],
+  [
+    "Maibatsu Sanchez",
+    "Vehicle spawn",
+    "←↑→↓←←→↑",
+    "Clear five criminal challenges."
+  ],
+  [
+    "Max Ammo",
+    "Combat",
+    "↓↑→↓←←↑↑↓←",
+    "Earn 25 bronze-or-better medals at shooting ranges."
+  ],
+  [
+    "Migraine",
+    "Screen filter",
+    "↓↓↑→→↑←←↓↑",
+    "Stay alive for six minutes at six stars."
+  ],
+  [
+    "Move Time Forward",
+    "Weather and time",
+    "↓→↑↓→↑↑",
+    "Collect 10 watches."
+  ],
+  [
+    "MTL Pumper",
+    "Vehicle spawn",
+    "←↑→↓←→→↑",
+    "Discover the Pumper in the Progression menu."
+  ],
+  [
+    "Nagasaki Carbon RS",
+    "Vehicle spawn",
+    "←↑→↓←←↑↑",
+    "Clear every exploration challenge."
+  ],
+  [
+    "Nagasaki Sea Sparrow",
+    "Vehicle spawn",
+    "←↑→↓←↑↑→",
+    "Clear five exploration challenges."
+  ],
+  [
+    "Neon Jungle",
+    "Screen filter",
+    "↓↓↑→→↑←←↑←",
+    "Discover the 16 Girlypop vehicles."
+  ],
+  [
+    "No Fall Damage",
+    "Player",
+    "↓↑↑↑↑↑↑↑↓",
+    "Survive 20 freefalls from 40 feet."
+  ],
+  [
+    "No Reload",
+    "Combat",
+    "↓↑→↓←←↑↓↓↑",
+    "Earn gold 25 times at shooting ranges."
+  ],
+  [
+    "Parachute",
+    "Player",
+    "→↑←↑→↑←↑→",
+    "Make 50 skydives or BASE jumps from at least 300 ft."
+  ],
+  [
+    "Pause Time of Day",
+    "Weather and time",
+    "↓→↑↓→↑←",
+    "Collect 20 watches."
+  ],
+  [
+    "Pinhole",
+    "Screen filter",
+    "↓↓↑→→↑←←↑↓",
+    "Finish 25 gang operations with your partner."
+  ],
+  [
+    "Pixel Art",
+    "Screen filter",
+    "↓↓↑→→↑←←←↓",
+    "Earn $250,000 by selling collectibles."
+  ],
+  [
+    "Powdered Sugar",
+    "Screen filter",
+    "↓↓↑→→↑←←↑→",
+    "Use WAiNK to scan every piece of space debris."
+  ],
+  [
+    "Progen Emerus",
+    "Vehicle spawn",
+    "←↑→↓←→↑→",
+    "Clear every vehicle challenge."
+  ],
+  [
+    "Raise Heat Level",
+    "Player",
+    "←↓→↓↑↓↑",
+    "Shake a three-star wanted level 25 times."
+  ],
+  [
+    "Raise Wanted Level",
+    "Player",
+    "←↓→↓↑→↑",
+    "Escape a three-star wanted level 50 times."
+  ],
+  [
+    "Repair Vehicle",
+    "Player",
+    "→↓↓→↓→→↓",
+    "Win 10 races at Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway."
+  ],
+  [
+    "Speeder 700 GT",
+    "Vehicle spawn",
+    "←↑→↓←↓↑↑",
+    "Clear five combat challenges."
+  ],
+  [
+    "Super Jump",
+    "Player",
+    "↓↑↑↓↑↓↑↓↑↑",
+    "Jump a vehicle at least 15 metres over a drawbridge 50 times."
+  ],
+  [
+    "Truffade Thrax",
+    "Vehicle spawn",
+    "←↑→↓←→↑↑",
+    "Clear every shopping challenge."
+  ],
+  [
+    "Tuff BMX",
+    "Vehicle spawn",
+    "←↑→↓←←↑→",
+    "Clear five fitness challenges."
+  ],
+  [
+    "Unlimited Focus",
+    "Player",
+    "↓↑↑↓↑↓↑↓↑→",
+    "Land 100 fatal headshots."
+  ],
+  [
+    "Unlimited Nitrous",
+    "Player",
+    "→↓↓→↓→→←",
+    "Land 50 stunt jumps."
+  ],
+  [
+    "Vapid Stanier G2 Taxi",
+    "Vehicle spawn",
+    "←↑→↓←→→←",
+    "Clear five sports challenges."
+  ],
+  [
+    "Vehicle Force",
+    "Combat",
+    "↓↑←←→↓←↑↓",
+    "Kill 25 enemies using a vehicle."
+  ],
+  [
+    "Videotape",
+    "Screen filter",
+    "↓↓↑→→↑←←→↓",
+    "Do 50 activities with your partner."
+  ],
+  [
+    "Western Zombie Bobber",
+    "Vehicle spawn",
+    "←↑→↓←←↑↓",
+    "Clear every criminal challenge."
+  ],
+  [
+    "Yesteryear",
+    "Screen filter",
+    "↓↓↑→→↑←←→↑",
+    "Discover the Ridgway."
+  ]
+]
