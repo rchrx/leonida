@@ -6,7 +6,9 @@
     "dev": "vite --host 0.0.0.0 --port 3000",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0 --port 3000",
-    "test": "node check.mjs"
+    "test": "node check.mjs",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "keywords": [],
   "author": "",
@@ -21,6 +23,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^6.3.1",
+    "gh-pages": "^6.3.0",
     "playwright": "^1.66.0",
     "prettier": "^3.5.3",
     "sharp": "^0.34.3",

@@ -5,4 +5,5 @@ export default defineConfig({
   plugins: [react()],
   server: { allowedHosts, strictPort: true },
   preview: { allowedHosts },
+  base: "/leonida/",
 });
